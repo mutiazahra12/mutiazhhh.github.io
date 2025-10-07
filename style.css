@@ -1,0 +1,29 @@
+        background-color: #ffebee;
+        color: #d32f2f;
+        text-align: center;
+        padding: 50px;
+        margin: 0;
+    }
+    h1 {
+        font-size: 2.5em;
+        color: #c2185b;
+        margin-bottom: 20px;
+    }
+    .quote {
+        font-size: 1.5em;
+        font-style: italic;
+        margin: 20px 0;
+        padding: 20px;
+        background-color: #fff;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        max-width: 600px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .heart {
+        color: #e91e63;
+        font-size: 2em;
+        margin: 10px;
+    }
+</style>
